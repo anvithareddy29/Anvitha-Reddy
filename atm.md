@@ -8,7 +8,7 @@ Automated teller machine
 
 
 
-public class Main{
+1.public class Main{
 
 double balance=10000;
 
