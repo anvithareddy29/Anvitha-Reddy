@@ -1,6 +1,0 @@
-practice 
-
-se
-
-external
-
